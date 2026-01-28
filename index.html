@@ -1,0 +1,1301 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scandi Home Store</title>
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header class="site-header">
+      <!-- Row 1: Announcement -->
+      <div class="topbar">
+        <div
+          class="container d-flex align-items-center justify-content-center h-100"
+        >
+          <span class="topbar-text"
+            >Celebrate Summer With Upto 70% Off Select Style</span
+          >
+        </div>
+      </div>
+      <!-- Row 2: Utility -->
+      <div class="utilitybar border-bottom">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-4"></div>
+            <div class="col-4 text-center">
+              <div class="logo-badge mx-auto">o | s</div>
+            </div>
+            <div class="col-4">
+              <div
+                class="d-flex justify-content-end align-items-center gap-3 utility-links"
+              >
+                <a href="#" class="text-dark"><i class="bi bi-heart"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-bag"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-person"></i></a>
+                <a
+                  href="#"
+                  class="text-dark text-decoration-none d-none d-xl-inline"
+                  >Dealer Log In</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Row 3: Primary Nav -->
+      <nav class="mainnav border-bottom" aria-label="Primary navigation">
+        <div
+          class="container d-flex align-items-center justify-content-between h-100"
+        >
+          <button
+            class="nav-toggle d-lg-none"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+          >
+            <i class="bi bi-list"></i>
+          </button>
+          <div class="d-flex align-items-center gap-4 main-links">
+            <a href="#" class="nav-link active-pill">Shop</a>
+            <a href="#" class="nav-link plain-link">Discover</a>
+            <a href="#" class="nav-link plain-link">Style Expert</a>
+            <a href="#" class="nav-link plain-link">Sustainability</a>
+            <a href="#" class="nav-link plain-link">Blog</a>
+            <a href="#" class="nav-link plain-link">Store Locator</a>
+            <a href="#" class="nav-link plain-link">Styling</a>
+          </div>
+          <button
+            class="nav-link plain-link d-flex align-items-center gap-2 search-link nav-search-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="navSearchPanel"
+          >
+            <i class="bi bi-search"></i><span>Search</span>
+          </button>
+          <form class="nav-search" id="navSearchPanel" role="search">
+            <div class="nav-search-field">
+              <i class="bi bi-search"></i>
+              <input
+                type="search"
+                name="query"
+                placeholder="Search products, styles, rooms..."
+                aria-label="Search site"
+              />
+            </div>
+            <button class="btn btn-dark btn-sm" type="submit">Go</button>
+          </form>
+        </div>
+      </nav>
+      <div class="cat-toggle-wrapper d-lg-none">
+        <div class="container">
+          <button
+            class="cat-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-catnav"
+          >
+            <span>Browse categories</span>
+            <i class="bi bi-chevron-down cat-toggle-icon"></i>
+          </button>
+        </div>
+      </div>
+      <!-- Row 4: Category Nav -->
+      <nav class="catnav" id="mobile-catnav" aria-label="Category navigation">
+        <div class="container">
+          <div class="d-flex align-items-center gap-4 cat-links">
+            <a href="#" class="nav-link plain-link">Bedding</a>
+            <a href="#" class="nav-link plain-link">Bath</a>
+            <a href="#" class="nav-link plain-link">Ready Made Curtains</a>
+            <a href="#" class="nav-link plain-link">Cushion Cover</a>
+            <a href="#" class="nav-link plain-link">Gifting</a>
+            <a href="#" class="nav-link plain-link">Kids</a>
+            <a href="#" class="nav-link plain-link">Decor Accessories</a>
+            <a href="#" class="nav-link plain-link">Offers</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="bg-main">
+      <!-- Hero Section -->
+      <section class="hero-section position-relative">
+        <div
+          id="heroCarousel"
+          class="carousel slide carousel-fade hero-carousel"
+          data-bs-ride="carousel"
+          data-bs-interval="5500"
+          data-bs-pause="hover"
+        >
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="3"
+              aria-label="Slide 4"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="4"
+              aria-label="Slide 5"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="5"
+              aria-label="Slide 6"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide-to="6"
+              aria-label="Slide 7"
+            ></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="hero-bg">
+                <img
+                  src="assets/images/styling-desk-1600x900.jpg"
+                  alt="Hero Slide"
+                />
+              </div>
+              <div class="hero-overlay"></div>
+              <div class="container h-100 d-flex align-items-center">
+                <div class="hero-caption">
+                  <p class="hero-label mb-2">
+                    Styleexpert Home Styling Service
+                  </p>
+                  <h1 class="hero-title mb-3">
+                    Get your homes and project style by our exclusive styling
+                    service
+                  </h1>
+                  <a href="#" class="btn btn-dark hero-btn">Find Out More</a>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="hero-bg">
+                <img
+                  src="assets/images/serene-bedroom-1600x900.jpg"
+                  alt="Hero Slide"
+                />
+              </div>
+              <div class="hero-overlay"></div>
+              <div class="container h-100 d-flex align-items-center">
+                <div class="hero-caption">
+                  <p class="hero-label mb-2">
+                    Styleexpert Home Styling Service
+                  </p>
+                  <h1 class="hero-title mb-3">
+                    Elevate your retreats with soft textures and calming tones
+                  </h1>
+                  <a href="#" class="btn btn-dark hero-btn">Find Out More</a>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="hero-bg">
+                <img
+                  src="assets/images/living-soft-1600x900.jpg"
+                  alt="Hero Slide"
+                />
+              </div>
+              <div class="hero-overlay"></div>
+              <div class="container h-100 d-flex align-items-center">
+                <div class="hero-caption">
+                  <p class="hero-label mb-2">
+                    Styleexpert Home Styling Service
+                  </p>
+                  <h1 class="hero-title mb-3">
+                    Curated details that refresh your living spaces effortlessly
+                  </h1>
+                  <a href="#" class="btn btn-dark hero-btn">Find Out More</a>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="hero-bg">
+                <img
+                  src="assets/images/linen-suite-1600x900.jpg"
+                  alt="Hero Slide"
+                />
+              </div>
+              <div class="hero-overlay"></div>
+              <div class="container h-100 d-flex align-items-center">
+                <div class="hero-caption">
+                  <p class="hero-label mb-2">
+                    Styleexpert Home Styling Service
+                  </p>
+                  <h1 class="hero-title mb-3">
+                    Layered linens and sculptural accents for elevated bedrooms
+                  </h1>
+                  <a href="#" class="btn btn-dark hero-btn">Find Out More</a>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="hero-bg">
+                <img
+                  src="assets/images/neutral-lounge-1600x900.jpg"
+                  alt="Hero Slide"
+                />
+              </div>
+              <div class="hero-overlay"></div>
+              <div class="container h-100 d-flex align-items-center">
+                <div class="hero-caption">
+                  <p class="hero-label mb-2">
+                    Styleexpert Home Styling Service
+                  </p>
+                  <h1 class="hero-title mb-3">
+                    Calm neutral palettes with artisanal textures
+                  </h1>
+                  <a href="#" class="btn btn-dark hero-btn">Find Out More</a>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="hero-bg">
+                <img
+                  src="assets/images/soft-curtains-1600x900.jpg"
+                  alt="Hero Slide"
+                />
+              </div>
+              <div class="hero-overlay"></div>
+              <div class="container h-100 d-flex align-items-center">
+                <div class="hero-caption">
+                  <p class="hero-label mb-2">
+                    Styleexpert Home Styling Service
+                  </p>
+                  <h1 class="hero-title mb-3">
+                    Custom drapery and soft furnishings to finish every space
+                  </h1>
+                  <a href="#" class="btn btn-dark hero-btn">Find Out More</a>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="hero-bg">
+                <img
+                  src="assets/images/scandi-dining-1600x900.jpg"
+                  alt="Hero Slide"
+                />
+              </div>
+              <div class="hero-overlay"></div>
+              <div class="container h-100 d-flex align-items-center">
+                <div class="hero-caption">
+                  <p class="hero-label mb-2">
+                    Styleexpert Home Styling Service
+                  </p>
+                  <h1 class="hero-title mb-3">
+                    Thoughtfully styled dining moments for everyday gatherings
+                  </h1>
+                  <a href="#" class="btn btn-dark hero-btn">Find Out More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev hero-control"
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next hero-control"
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Shop Categories -->
+      <section class="categories-section">
+        <div class="container">
+          <div class="text-center mb-4 animate fade-up">
+            <h2 class="categories-heading">SHOP CATEGORIES</h2>
+          </div>
+          <div class="position-relative">
+            <button
+              class="cat-chevron cat-left d-none d-xl-flex"
+              type="button"
+              aria-label="Previous categories"
+            >
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <button
+              class="cat-chevron cat-right d-none d-xl-flex"
+              type="button"
+              aria-label="Next categories"
+            >
+              <i class="bi bi-chevron-right"></i>
+            </button>
+            <div class="categories-track animate fade-up">
+              <div class="category-poster">
+                <div class="category-image">
+                  <img
+                    src="assets/images/cushion-styled-800x1000.jpg"
+                    alt="Cushion Cover"
+                  />
+                  <div class="category-gradient"></div>
+                  <div class="category-strip overlay-strip">
+                    <div>
+                      <div class="strip-label text-white">SHOP</div>
+                      <div class="strip-title text-white">Cushion Cover</div>
+                    </div>
+                    <i class="bi bi-arrow-right text-white"></i>
+                  </div>
+                </div>
+                <div class="category-strip base-strip">
+                  <div>
+                    <div class="strip-label">SHOP</div>
+                    <div class="strip-title">Cushion Cover</div>
+                  </div>
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+              </div>
+              <div class="category-poster">
+                <div class="category-image">
+                  <img
+                    src="assets/images/living-room-800x1000.jpg"
+                    alt="Living Room"
+                  />
+                  <div class="category-gradient"></div>
+                  <div class="category-strip overlay-strip">
+                    <div>
+                      <div class="strip-label text-white">SHOP</div>
+                      <div class="strip-title text-white">Living Room</div>
+                    </div>
+                    <i class="bi bi-arrow-right text-white"></i>
+                  </div>
+                </div>
+                <div class="category-strip base-strip">
+                  <div>
+                    <div class="strip-label">SHOP</div>
+                    <div class="strip-title">Living Room</div>
+                  </div>
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+              </div>
+              <div class="category-poster">
+                <div class="category-image">
+                  <img
+                    src="assets/images/accessories-living-800x1000.jpg"
+                    alt="Home Accessories"
+                  />
+                  <div class="category-gradient"></div>
+                  <div class="category-strip overlay-strip">
+                    <div>
+                      <div class="strip-label text-white">SHOP</div>
+                      <div class="strip-title text-white">Home Accessories</div>
+                    </div>
+                    <i class="bi bi-arrow-right text-white"></i>
+                  </div>
+                </div>
+                <div class="category-strip base-strip">
+                  <div>
+                    <div class="strip-label">SHOP</div>
+                    <div class="strip-title">Home Accessories</div>
+                  </div>
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+              </div>
+              <div class="category-poster">
+                <div class="category-image">
+                  <img src="assets/images/kids-room-800x1000.jpg" alt="Kids" />
+                  <div class="category-gradient"></div>
+                  <div class="category-strip overlay-strip">
+                    <div>
+                      <div class="strip-label text-white">SHOP</div>
+                      <div class="strip-title text-white">Kids</div>
+                    </div>
+                    <i class="bi bi-arrow-right text-white"></i>
+                  </div>
+                </div>
+                <div class="category-strip base-strip">
+                  <div>
+                    <div class="strip-label">SHOP</div>
+                    <div class="strip-title">Kids</div>
+                  </div>
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+              </div>
+              <div class="category-poster">
+                <div class="category-image">
+                  <img
+                    src="assets/images/bedding-gold-800x1000.jpg"
+                    alt="Bedding"
+                  />
+                  <div class="category-gradient"></div>
+                  <div class="category-strip overlay-strip">
+                    <div>
+                      <div class="strip-label text-white">SHOP</div>
+                      <div class="strip-title text-white">Bedding</div>
+                    </div>
+                    <i class="bi bi-arrow-right text-white"></i>
+                  </div>
+                </div>
+                <div class="category-strip base-strip">
+                  <div>
+                    <div class="strip-label">SHOP</div>
+                    <div class="strip-title">Bedding</div>
+                  </div>
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+              </div>
+              <div class="category-poster">
+                <div class="category-image">
+                  <img src="assets/images/spa-bath-800x1000.jpg" alt="Bath" />
+                  <div class="category-gradient"></div>
+                  <div class="category-strip overlay-strip">
+                    <div>
+                      <div class="strip-label text-white">SHOP</div>
+                      <div class="strip-title text-white">Bath</div>
+                    </div>
+                    <i class="bi bi-arrow-right text-white"></i>
+                  </div>
+                </div>
+                <div class="category-strip base-strip">
+                  <div>
+                    <div class="strip-label">SHOP</div>
+                    <div class="strip-title">Bath</div>
+                  </div>
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+              </div>
+              <div class="category-poster">
+                <div class="category-image">
+                  <img
+                    src="assets/images/dining-room-800x1000.jpg"
+                    alt="Dining"
+                  />
+                  <div class="category-gradient"></div>
+                  <div class="category-strip overlay-strip">
+                    <div>
+                      <div class="strip-label text-white">SHOP</div>
+                      <div class="strip-title text-white">Dining</div>
+                    </div>
+                    <i class="bi bi-arrow-right text-white"></i>
+                  </div>
+                </div>
+                <div class="category-strip base-strip">
+                  <div>
+                    <div class="strip-label">SHOP</div>
+                    <div class="strip-title">Dining</div>
+                  </div>
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- New Arrivals -->
+      <section class="arrivals-section py-5">
+        <div class="container">
+          <div class="text-center mb-4">
+            <h2 class="arrivals-heading">NEW ARRIVALS</h2>
+          </div>
+          <div class="row g-lg-4 g-3 align-items-stretch">
+            <div class="col-lg-7">
+              <div class="arrival-hero h-100 d-flex flex-column">
+                <div class="hero-img">
+                  <img
+                    src="assets/images/yuuga-suite-1100x1000.jpg"
+                    alt="Yuuga Okinawa Collection"
+                  />
+                </div>
+                <div class="hero-caption">
+                  <h3 class="mb-1">Yuuga</h3>
+                  <p class="mb-3 text-muted">Okinawa Collection</p>
+                  <a class="btn btn-dark w-100 hero-cta" href="#"
+                    >EXPLORE ALL NEW BEDDING COLLECTION</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="row g-3 row-cols-1 row-cols-sm-2 h-100 arrivals-grid">
+                <div class="col d-flex">
+                  <div class="arrival-card w-100 d-flex flex-column">
+                    <div class="arrival-img">
+                      <img
+                        src="assets/images/eliza-700x520.jpg"
+                        alt="Eliza Celadon Off White"
+                      />
+                      <div class="arrival-icons">
+                        <i class="bi bi-heart"></i><i class="bi bi-eye"></i>
+                      </div>
+                    </div>
+                    <div class="arrival-meta">
+                      <div>
+                        <div class="arrival-title">Eliza Celadon Off White</div>
+                        <div class="arrival-sub">Virasat</div>
+                      </div>
+                      <div class="arrival-price">&#8377; 3,390.00</div>
+                    </div>
+                    <div class="arrival-actions">
+                      <a class="btn btn-dark btn-sm w-100" href="#"
+                        >ADD TO CART</a
+                      >
+                      <a class="btn btn-dark btn-sm w-100" href="#">BUY NOW</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col d-flex">
+                  <div class="arrival-card w-100 d-flex flex-column">
+                    <div class="arrival-img">
+                      <img
+                        src="assets/images/dewdrop-700x520.jpg"
+                        alt="Dewdrop Cylon"
+                      />
+                      <div class="arrival-icons">
+                        <i class="bi bi-heart"></i><i class="bi bi-eye"></i>
+                      </div>
+                    </div>
+                    <div class="arrival-meta">
+                      <div>
+                        <div class="arrival-title">Dewdrop Cylon</div>
+                        <div class="arrival-sub">Orion</div>
+                      </div>
+                      <div class="arrival-price">&#8377; 3,600.00</div>
+                    </div>
+                    <div class="arrival-actions">
+                      <a class="btn btn-dark btn-sm w-100" href="#"
+                        >ADD TO CART</a
+                      >
+                      <a class="btn btn-dark btn-sm w-100" href="#">BUY NOW</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col d-flex">
+                  <div class="arrival-card w-100 d-flex flex-column">
+                    <div class="arrival-img">
+                      <img
+                        src="assets/images/waverest-700x520.jpg"
+                        alt="Waverest Persian Black"
+                      />
+                      <div class="arrival-icons">
+                        <i class="bi bi-heart"></i><i class="bi bi-eye"></i>
+                      </div>
+                    </div>
+                    <div class="arrival-meta">
+                      <div>
+                        <div class="arrival-title">Waverest Persian Black</div>
+                        <div class="arrival-sub">Elemental</div>
+                      </div>
+                      <div class="arrival-price">&#8377; 2,590.00</div>
+                    </div>
+                    <div class="arrival-actions">
+                      <a class="btn btn-dark btn-sm w-100" href="#"
+                        >ADD TO CART</a
+                      >
+                      <a class="btn btn-dark btn-sm w-100" href="#">BUY NOW</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col d-flex">
+                  <div class="arrival-card w-100 d-flex flex-column">
+                    <div class="arrival-img">
+                      <img
+                        src="assets/images/royalgrey-700x520.jpg"
+                        alt="Royal Paisley Grey"
+                      />
+                      <div class="arrival-icons">
+                        <i class="bi bi-heart"></i><i class="bi bi-eye"></i>
+                      </div>
+                    </div>
+                    <div class="arrival-meta">
+                      <div>
+                        <div class="arrival-title">Royal Paisley Grey</div>
+                        <div class="arrival-sub">Orion</div>
+                      </div>
+                      <div class="arrival-price">&#8377; 2,390.00</div>
+                    </div>
+                    <div class="arrival-actions">
+                      <a class="btn btn-dark btn-sm w-100" href="#"
+                        >ADD TO CART</a
+                      >
+                      <a class="btn btn-dark btn-sm w-100" href="#">BUY NOW</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Wide Banner -->
+      <section class="promo-banner animate">
+        <div class="container h-100">
+          <div class="promo-content">
+            <p class="promo-kicker">Effortless Summer Styling</p>
+            <h2 class="promo-title">Easy Updates, Elevated Spaces</h2>
+            <a href="#" class="promo-btn">Shop the Summer Collection</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Celebrate Summer Event -->
+      <section class="summer-event-section animate">
+        <div class="container">
+          <div class="text-center summer-head">
+            <p class="summer-kicker">Event</p>
+            <h2 class="summer-title">Celebrate Summer Event</h2>
+          </div>
+          <div class="summer-slider">
+            <button
+              class="summer-nav nav-left"
+              type="button"
+              data-dir="-1"
+              aria-label="Previous"
+            >
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="summer-track">
+              <article class="summer-card">
+                <div class="summer-photo">
+                  <img
+                    src="assets/images/unsplash-1.jpg"
+                    alt="Fenwick Long Chair"
+                  />
+                  <div class="hover-overlay">
+                    <h6>Fenwick Long Chair</h6>
+                    <p class="hover-offer">UP TO 70% OFF</p>
+                    <a href="#" class="summer-btn hover-btn">Add to Cart</a>
+                  </div>
+                </div>
+                <div class="summer-meta">
+                  <h6 class="summer-item">Fenwick Long Chair</h6>
+                  <div class="summer-prices">
+                    <span class="price-new">&#8377; 1,700.00</span>
+                    <span class="price-old">&#8377; 3,400.00</span>
+                    <span class="price-off">(50% off)</span>
+                  </div>
+                  <div class="summer-tag">Celebrate Summer Event</div>
+                </div>
+              </article>
+              <article class="summer-card">
+                <div class="summer-photo">
+                  <img
+                    src="assets/images/unsplash-2.jpg"
+                    alt="Furniture up to 70% off"
+                  />
+                  <div class="hover-overlay">
+                    <h6>Furniture</h6>
+                    <p class="hover-offer">UP TO 70% OFF</p>
+                    <a href="#" class="summer-btn hover-btn">Add to Cart</a>
+                  </div>
+                </div>
+                <div class="summer-meta">
+                  <h6 class="summer-item">Furniture</h6>
+                  <div class="summer-prices">
+                    <span class="price-new">&#8377; 2,350.00</span>
+                    <span class="price-old">&#8377; 4,700.00</span>
+                    <span class="price-off">(50% off)</span>
+                  </div>
+                  <div class="summer-tag">Celebrate Summer Event</div>
+                </div>
+              </article>
+              <article class="summer-card">
+                <div class="summer-photo">
+                  <img
+                    src="assets/images/unsplash-3.jpg"
+                    alt="Hastings Semi Flush Mount"
+                  />
+                  <div class="hover-overlay">
+                    <h6>Hastings Semi Flush Mount</h6>
+                    <p class="hover-offer">UP TO 70% OFF</p>
+                    <a href="#" class="summer-btn hover-btn">Add to Cart</a>
+                  </div>
+                </div>
+                <div class="summer-meta">
+                  <h6 class="summer-item">Hastings Semi Flush Mount</h6>
+                  <div class="summer-prices">
+                    <span class="price-new">&#8377; 2,500.00</span>
+                    <span class="price-old">&#8377; 1,250.00</span>
+                    <span class="price-off">(50% off)</span>
+                  </div>
+                  <div class="summer-tag">Celebrate Summer Event</div>
+                </div>
+              </article>
+              <article class="summer-card">
+                <div class="summer-photo">
+                  <img
+                    src="assets/images/unsplash-4.jpg"
+                    alt="Raftery Ottoman Sofa"
+                  />
+                  <div class="hover-overlay">
+                    <h6>Raftery Ottoman Sofa</h6>
+                    <p class="hover-offer">UP TO 70% OFF</p>
+                    <a href="#" class="summer-btn hover-btn">Add to Cart</a>
+                  </div>
+                </div>
+                <div class="summer-meta">
+                  <h6 class="summer-item">Raftery Ottoman Sofa</h6>
+                  <div class="summer-prices">
+                    <span class="price-new">&#8377; 4,700.00</span>
+                    <span class="price-old">&#8377; 2,350.00</span>
+                    <span class="price-off">(50% off)</span>
+                  </div>
+                  <div class="summer-tag">Celebrate Summer Event</div>
+                </div>
+              </article>
+              <article class="summer-card">
+                <div class="summer-photo">
+                  <img
+                    src="assets/images/unsplash-5.jpg"
+                    alt="Baltic Lounge Set"
+                  />
+                  <div class="hover-overlay">
+                    <h6>Baltic Lounge Set</h6>
+                    <p class="hover-offer">UP TO 70% OFF</p>
+                    <a href="#" class="summer-btn hover-btn">Add to Cart</a>
+                  </div>
+                </div>
+                <div class="summer-meta">
+                  <h6 class="summer-item">Baltic Lounge Set</h6>
+                  <div class="summer-prices">
+                    <span class="price-new">&#8377; 3,900.00</span>
+                    <span class="price-old">&#8377; 7,800.00</span>
+                    <span class="price-off">(50% off)</span>
+                  </div>
+                  <div class="summer-tag">Celebrate Summer Event</div>
+                </div>
+              </article>
+            </div>
+            <button
+              class="summer-nav nav-right"
+              type="button"
+              data-dir="1"
+              aria-label="Next"
+            >
+              <i class="bi bi-chevron-right"></i>
+            </button>
+          </div>
+          <div class="summer-view text-center">
+            <a href="#" class="summer-viewall">View All</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- COLLAGE + FEATURES -->
+      <section class="collage-block animate">
+        <div class="container">
+          <div class="collage-wrap">
+            <div class="collage-grid">
+              <a
+                class="collage-tile"
+                href="#"
+                style="--bg: url('https://picsum.photos/900/700?random=201')"
+              >
+                <!-- <span class="sr-only">Collection tile 1</span> -->
+              </a>
+              <a
+                class="collage-tile"
+                href="#"
+                style="--bg: url('https://picsum.photos/900/700?random=202')"
+              >
+                <!-- <span class="sr-only">Collection tile 2</span> -->
+              </a>
+              <a
+                class="collage-tile"
+                href="#"
+                style="--bg: url('https://picsum.photos/900/700?random=203')"
+              >
+                <!-- <span class="sr-only">Collection tile 3</span> -->
+              </a>
+            </div>
+            <div class="collage-overlay">
+              <div class="collage-eyebrow">EUROPEAN CHARM, ELEVATED</div>
+              <h2 class="collage-title">
+                Meet Our Sharland England Collection
+              </h2>
+              <a class="collage-cta" href="#">SHOP NOW</a>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="bi bi-star"></i></div>
+              <div class="feature-title">McGee Rewards</div>
+              <div class="feature-text">
+                Earn points on every purchase when<br />you join for free.
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon"><i class="bi bi-flower1"></i></div>
+              <div class="feature-title">Designed to Last</div>
+              <div class="feature-text">
+                We select every piece in our collection to<br />grow with your
+                home.
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon"><i class="bi bi-briefcase"></i></div>
+              <div class="feature-title">Designer Trade Program</div>
+              <div class="feature-text">
+                We love working with fellow design<br />professionals.
+                <a href="#" class="feature-link">Apply today.</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <!-- TOP: 5 columns -->
+        <div class="row g-4 footer-top">
+          <div class="col-6 col-lg">
+            <h6 class="footer-heading">ONLINE SHOP</h6>
+            <ul class="footer-list">
+              <li><a href="#">Bed</a></li>
+              <li><a href="#">Bath</a></li>
+              <li><a href="#">Ready Made Curtains</a></li>
+              <li><a href="#">Cushion Cover</a></li>
+              <li><a href="#">Gifting</a></li>
+              <li><a href="#">Home Decor Accessories</a></li>
+              <li><a href="#">Offers</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-lg">
+            <h6 class="footer-heading">DISCOVER</h6>
+            <ul class="footer-list">
+              <li><a href="#">Curtains</a></li>
+              <li><a href="#">Upholstery</a></li>
+              <li><a href="#">Blinds</a></li>
+              <li><a href="#">Wallpaper</a></li>
+              <li><a href="#">Sunbrella</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-lg">
+            <h6 class="footer-heading">CORPORATE</h6>
+            <ul class="footer-list">
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Leadership</a></li>
+              <li><a href="#">Milestone</a></li>
+              <li><a href="#">Style Expert</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Store Locator</a></li>
+              <li><a href="#">Media</a></li>
+              <li><a href="#">Legal Policy</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">News & Events</a></li>
+              <li><a href="#">Franchise Enquiry</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-lg">
+            <h6 class="footer-heading">CUSTOMER SERVICE</h6>
+            <ul class="footer-list">
+              <li><a href="#">FAQs</a></li>
+              <li><a href="#">Exchange Policy</a></li>
+              <li><a href="#">Track My Order</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Cancellation Policy</a></li>
+              <li><a href="#">Site Map</a></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-lg">
+            <h6 class="footer-heading">GET IN TOUCH</h6>
+            <ul class="footer-list">
+              <li><a href="#">Live Chat</a></li>
+              <li><a href="#">WhatsApp Chat</a></li>
+              <li><a href="#">Leave Us Feedback</a></li>
+              <li><a href="#">Request an Appointment</a></li>
+            </ul>
+
+            <div class="footer-miniheading mt-3">CALL US</div>
+            <div class="footer-smalltext">1800-2587-9526 (Toll Free)</div>
+
+            <div class="footer-miniheading mt-3">FOLLOW US</div>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook">f</a>
+              <a href="#" aria-label="Instagram">◎</a>
+              <a href="#" aria-label="Twitter">𝕏</a>
+              <a href="#" aria-label="Google">G</a>
+              <a href="#" aria-label="LinkedIn">in</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- BOTTOM: newsletter + logo mark -->
+        <div class="row align-items-center footer-bottom">
+          <div class="col-12 col-lg-8">
+            <div class="footer-newsletter-label">
+              SUBSCRIBE TO OUR LATEST EMAILERS
+            </div>
+
+            <form class="footer-newsletter" action="#" method="post">
+              <input
+                class="footer-input"
+                type="email"
+                placeholder="Enter Your Email Address"
+              />
+              <button class="footer-join" type="submit">Join</button>
+            </form>
+          </div>
+
+          <div
+            class="col-12 col-lg-4 d-flex justify-content-lg-end mt-4 mt-lg-0"
+          >
+            <div class="footer-mark">
+              <span class="footer-mark-ring">O S</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      // Simple fade-up on view
+      const animated = document.querySelectorAll(".animate");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.2, rootMargin: "0px 0px -10% 0px" }
+      );
+      animated.forEach((el) => observer.observe(el));
+
+      // Summer event slider controls
+      const summerTrack = document.querySelector(".summer-track");
+      const summerNavs = document.querySelectorAll(".summer-nav");
+      if (summerTrack && summerNavs.length) {
+        summerNavs.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const dir = btn.dataset.dir === "-1" ? -1 : 1;
+            const shift = summerTrack.clientWidth * 0.8;
+            const maxScroll = summerTrack.scrollWidth - summerTrack.clientWidth;
+            const current = summerTrack.scrollLeft;
+            let target = current + dir * shift;
+            const buffer = 16;
+
+            if (dir === 1 && current >= maxScroll - buffer) {
+              target = 0; // loop to start
+            } else if (dir === -1 && current <= buffer) {
+              target = maxScroll; // loop to end
+            }
+
+            summerTrack.scrollTo({ left: target, behavior: "smooth" });
+          });
+        });
+      }
+
+      // Shop Categories slider: auto-slide + arrow controls
+      const categoriesTrack = document.querySelector(".categories-track");
+      const catLeft = document.querySelector(".cat-left");
+      const catRight = document.querySelector(".cat-right");
+      if (categoriesTrack) {
+        let catTimer = null;
+        const slideBy = () => {
+          // scroll so the next full poster is visible; use poster width
+          const poster = categoriesTrack.querySelector(".category-poster");
+          if (!poster) return 0;
+          const style = getComputedStyle(poster);
+          const gap = parseFloat(getComputedStyle(categoriesTrack).gap || 0);
+          const width = poster.clientWidth + gap;
+          return width;
+        };
+
+        const autoAdvance = () => {
+          const shift = slideBy();
+          const maxScroll =
+            categoriesTrack.scrollWidth - categoriesTrack.clientWidth;
+          let next = Math.min(categoriesTrack.scrollLeft + shift, maxScroll);
+          if (categoriesTrack.scrollLeft >= maxScroll - 8) next = 0; // loop
+          categoriesTrack.scrollTo({ left: next, behavior: "smooth" });
+        };
+
+        const startCats = () => {
+          if (catTimer) return;
+          catTimer = setInterval(autoAdvance, 3500);
+        };
+        const stopCats = () => {
+          if (catTimer) {
+            clearInterval(catTimer);
+            catTimer = null;
+          }
+        };
+
+        // Arrow click handlers
+        if (catLeft) {
+          catLeft.addEventListener("click", () => {
+            const shift = slideBy();
+            const maxScroll =
+              categoriesTrack.scrollWidth - categoriesTrack.clientWidth;
+            let target = categoriesTrack.scrollLeft - shift;
+            if (target <= 8) target = maxScroll; // loop to end
+            categoriesTrack.scrollTo({ left: target, behavior: "smooth" });
+          });
+        }
+        if (catRight) {
+          catRight.addEventListener("click", () => {
+            const shift = slideBy();
+            const maxScroll =
+              categoriesTrack.scrollWidth - categoriesTrack.clientWidth;
+            let target = categoriesTrack.scrollLeft + shift;
+            if (categoriesTrack.scrollLeft >= maxScroll - 8) target = 0; // loop to start
+            categoriesTrack.scrollTo({ left: target, behavior: "smooth" });
+          });
+        }
+
+        // Pause on hover / focus
+        categoriesTrack.addEventListener("mouseenter", stopCats);
+        categoriesTrack.addEventListener("mouseleave", startCats);
+        categoriesTrack.addEventListener("focusin", stopCats);
+        categoriesTrack.addEventListener("focusout", startCats);
+
+        // Start auto sliding when images loaded to get correct widths
+        const imgs = categoriesTrack.querySelectorAll("img");
+        let loaded = 0;
+        if (imgs.length === 0) startCats();
+        else {
+          imgs.forEach((img) => {
+            if (img.complete) {
+              loaded += 1;
+              if (loaded === imgs.length) startCats();
+            } else {
+              img.addEventListener("load", () => {
+                loaded += 1;
+                if (loaded === imgs.length) startCats();
+              });
+            }
+          });
+        }
+      }
+
+      // Auto-cycle arrivals grid (2x2) by rotating items
+      const arrivalsGrid = document.querySelector(".arrivals-grid");
+      if (arrivalsGrid) {
+        let arrivalsTimer = null;
+        const rotateArrivals = () => {
+          const first = arrivalsGrid.firstElementChild;
+          if (first && arrivalsGrid.children.length > 1) {
+            arrivalsGrid.appendChild(first);
+          }
+        };
+        const startArrivals = () => {
+          arrivalsTimer = setInterval(rotateArrivals, 5000);
+        };
+        const stopArrivals = () => {
+          if (arrivalsTimer) {
+            clearInterval(arrivalsTimer);
+            arrivalsTimer = null;
+          }
+        };
+        arrivalsGrid.addEventListener("mouseenter", stopArrivals);
+        arrivalsGrid.addEventListener("mouseleave", startArrivals);
+        startArrivals();
+      }
+
+      // Mobile nav toggle
+      const navToggle = document.querySelector(".nav-toggle");
+      const mainLinks = document.querySelector(".main-links");
+      const catNav = document.querySelector(".catnav");
+      const catToggle = document.querySelector(".cat-toggle");
+      const searchToggle = document.querySelector(".nav-search-toggle");
+      const searchForm = document.querySelector(".nav-search");
+      const searchInput = searchForm
+        ? searchForm.querySelector('input[type="search"]')
+        : null;
+      const menuIcon = '<i class="bi bi-list"></i>';
+      const closeIcon = '<i class="bi bi-x-lg"></i>';
+
+      function setSearchOpen(isOpen) {
+        if (!searchForm || !searchToggle) return;
+        searchForm.classList.toggle("is-open", isOpen);
+        searchToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        if (isOpen && searchInput && window.innerWidth >= 992) {
+          searchInput.focus();
+        }
+        if (!isOpen && searchInput) {
+          searchInput.blur();
+        }
+      }
+
+      function setMainNavOpen(isOpen) {
+        if (!navToggle || !mainLinks) return;
+        mainLinks.classList.toggle("is-open", isOpen);
+        navToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        navToggle.innerHTML = isOpen ? closeIcon : menuIcon;
+        if (isOpen && window.innerWidth < 992) {
+          setSearchOpen(true);
+        }
+        if (!isOpen && catNav) {
+          catNav.classList.remove("is-open");
+          if (catToggle) {
+            catToggle.setAttribute("aria-expanded", "false");
+          }
+        }
+        if (!isOpen) {
+          setSearchOpen(false);
+        }
+      }
+
+      if (navToggle && mainLinks) {
+        navToggle.setAttribute("aria-expanded", "false");
+
+        navToggle.addEventListener("click", () => {
+          const isOpen = mainLinks.classList.contains("is-open");
+          setMainNavOpen(!isOpen);
+        });
+
+        mainLinks.querySelectorAll("a").forEach((link) =>
+          link.addEventListener("click", () => {
+            if (window.innerWidth < 992) {
+              setMainNavOpen(false);
+            }
+          })
+        );
+
+        window.addEventListener("resize", () => {
+          if (window.innerWidth >= 992) {
+            setMainNavOpen(false);
+          }
+        });
+      }
+
+      if (searchToggle && searchForm) {
+        searchToggle.addEventListener("click", () => {
+          const isOpen = searchForm.classList.contains("is-open");
+          // Open/close search panel only — avoid opening the full main nav on small screens
+          setSearchOpen(!isOpen);
+        });
+
+        searchForm.addEventListener("submit", (event) => {
+          event.preventDefault();
+          setSearchOpen(false);
+          if (window.innerWidth < 992) {
+            setMainNavOpen(false);
+          }
+        });
+      } else if (searchForm && !searchToggle) {
+        // On mobile we auto-show search when nav opens; ensure closed by default
+        searchForm.classList.remove("is-open");
+      }
+
+      if (catToggle && catNav) {
+        catToggle.addEventListener("click", () => {
+          const isOpen = catNav.classList.toggle("is-open");
+          catToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+        catNav.querySelectorAll("a").forEach((link) =>
+          link.addEventListener("click", () => {
+            if (window.innerWidth < 992) {
+              catNav.classList.remove("is-open");
+              catToggle.setAttribute("aria-expanded", "false");
+            }
+          })
+        );
+      }
+
+      // Close any open menus when clicking outside or pressing Escape
+      document.addEventListener("click", (event) => {
+        const target = event.target;
+        const isInsideNav =
+          (mainLinks && mainLinks.contains(target)) ||
+          (navToggle && navToggle.contains(target)) ||
+          (catNav && catNav.contains(target)) ||
+          (catToggle && catToggle.contains(target)) ||
+          (searchForm && searchForm.contains(target)) ||
+          (searchToggle && searchToggle.contains(target));
+        if (!isInsideNav && window.innerWidth < 992) {
+          setMainNavOpen(false);
+          if (catNav) {
+            catNav.classList.remove("is-open");
+          }
+          if (catToggle) {
+            catToggle.setAttribute("aria-expanded", "false");
+          }
+        }
+        const isInsideSearch =
+          (searchForm && searchForm.contains(target)) ||
+          (searchToggle && searchToggle.contains(target));
+        if (!isInsideSearch) {
+          setSearchOpen(false);
+        }
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          setSearchOpen(false);
+          if (window.innerWidth < 992) {
+            setMainNavOpen(false);
+            if (catNav) {
+              catNav.classList.remove("is-open");
+            }
+            if (catToggle) {
+              catToggle.setAttribute("aria-expanded", "false");
+            }
+          }
+        }
+      });
+    </script>
+  </body>
+</html>
